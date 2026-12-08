@@ -182,15 +182,15 @@ public final class JJKNetwork {
         }
 
         @Override
-        public void toBytes(ByteBuf b) {
-            b.writeInt(kind);
-            b.writeDouble(x);
-            b.writeDouble(y);
-            b.writeDouble(z);
-            b.writeDouble(a);
-            b.writeDouble(b);
-            b.writeInt(count);
-            ByteBufUtils.writeUTF8String(b, sound == null ? "" : sound);
+        public void toBytes(ByteBuf buf) {
+            buf.writeInt(kind);
+            buf.writeDouble(x);
+            buf.writeDouble(y);
+            buf.writeDouble(z);
+            buf.writeDouble(a);
+            buf.writeDouble(b);
+            buf.writeInt(count);
+            ByteBufUtils.writeUTF8String(buf, sound == null ? "" : sound);
         }
 
         @Override
