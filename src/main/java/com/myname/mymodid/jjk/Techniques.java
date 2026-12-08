@@ -313,7 +313,7 @@ public final class Techniques {
                     if (t < 0.0D || t > def.range) continue;
                     Vec3 proj = start.addVector(dir.xCoord * t, dir.yCoord * t, dir.zCoord * t);
                     if (proj.distanceTo(c) > 2.4D) continue;
-                    hurt(p, e, damage * (1.0D - 0.4D * (t / def.range)));
+                    hurt(p, e, (float) (damage * (1.0D - 0.4D * (t / def.range))));
                     knock(p, e, 1.4D);
                     e.setFire(5);
                 }
