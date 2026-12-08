@@ -4,7 +4,7 @@ import java.util.ArrayList;
 import java.util.UUID;
 
 import net.minecraft.entity.SharedMonsterAttributes;
-import net.minecraft.entity.ai.attributes.AttributeInstance;
+import net.minecraft.entity.ai.attributes.IAttributeInstance;
 import net.minecraft.entity.ai.attributes.AttributeModifier;
 import net.minecraft.entity.player.EntityPlayer;
 import net.minecraft.entity.player.EntityPlayerMP;
@@ -268,7 +268,7 @@ public class PlayerData {
         if (player == null) return;
         double applied = speed ? appliedSpeed : appliedHealth;
         if (applied == value) return;
-        AttributeInstance inst = player.getEntityAttribute(attr);
+        IAttributeInstance inst = player.getEntityAttribute(attr);
         if (inst == null) return;
         AttributeModifier old = speed ? speedMod : healthMod;
         if (old != null) inst.removeModifier(old);
